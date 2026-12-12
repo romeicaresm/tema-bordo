@@ -8,7 +8,7 @@ detalhes dourados, fonte serifada e "RR" acima da caixa de mensagem.
 No prompt de uma sessão do Claude Code no terminal:
 
 ```
-/plugin install tema-bordo --marketplace <seu-usuario>/tema-bordo
+/plugin install tema-bordo --marketplace romeicaresm/tema-bordo
 ```
 
 Responda `y` para adicionar o marketplace e escolha o escopo.
@@ -16,5 +16,5 @@ Responda `y` para adicionar o marketplace e escolha o escopo.
 Ou, num shell:
 
 ```bash
-claude plugin install tema-bordo --marketplace <seu-usuario>/tema-bordo
+claude plugin install tema-bordo --marketplace romeicaresm/tema-bordo
 ```
