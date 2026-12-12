@@ -1,7 +1,7 @@
 # Tema Bordô
 
 Tema para os apps do Claude (desktop e celular): fundo vinho profundo, texto creme,
-detalhes dourados, fonte serifada e "RR" acima da caixa de mensagem.
+detalhes dourados, fonte serifada e "Romeica Resende" acima da caixa de mensagem.
 
 ## Instalação
 

@@ -54,7 +54,7 @@ export const register: Register = on => {
     return next(e)
   })
 
-  // "RR" em dourado, acima da caixa de mensagem.
+  // "Romeica Resende" em dourado, acima da caixa de mensagem.
   on('ui.render', { component: 'AbovePrompt' }, ($, e, next) => {
     if (e.props.hasSurvey) {
       return next(e)
@@ -63,7 +63,7 @@ export const register: Register = on => {
 
     return (
       <Box>
-        <Text bold color="#c9a45c">RR</Text>
+        <Text bold color="#c9a45c">Romeica Resende</Text>
       </Box>
     )
   })
