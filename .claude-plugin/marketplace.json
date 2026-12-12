@@ -1,0 +1,5 @@
+{
+  "name": "tema-bordo",
+  "owner": { "name": "RR" },
+  "plugins": [{ "name": "tema-bordo", "source": "./" }]
+}
